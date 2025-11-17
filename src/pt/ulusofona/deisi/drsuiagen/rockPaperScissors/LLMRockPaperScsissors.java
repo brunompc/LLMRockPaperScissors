@@ -77,6 +77,8 @@ public class LLMRockPaperScsissors {
     void execute() throws IOException, NoSuchAlgorithmException, InterruptedException, KeyManagementException {
 
         int userOption = askUserForChoice();
+
+        System.out.println("<O computador/LLM está a pensar...>");
         int llmOption = askLLMForChoice();
 
         String translatedUserOption = translateOption(userOption);
@@ -85,8 +87,8 @@ public class LLMRockPaperScsissors {
         String result = askLLMWhoWon(translatedUserOption, translatedLLMOption);
 
         System.out.println("Jogador 1 (Humano) escolheu: " + translatedUserOption);
-        System.out.println("Jogador 2 (LLM) escolheu: " + translatedLLMOption);
-        System.out.println("Vencedor:" + result);
+        System.out.println("Jogador 2 (Computador/LLM) escolheu: " + translatedLLMOption);
+        System.out.println("Vencedor: " + result);
     }
 
 }
